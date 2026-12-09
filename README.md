@@ -3,7 +3,7 @@ This repository contains materials for the Pilot-UKAIFA in-person course, Ethica
 
 ## Course Materials
 
-The course slides: 
+The course materials can be found here: [Slide](https://github.com/EPCCed/2026-12-09-Ethical-Issues-for-AI-Solutions/tree/main/Slide).
 
 
 Follow-up questions after the course can be addressed to training@ukaifa.org.uk.
